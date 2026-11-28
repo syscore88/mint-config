@@ -574,13 +574,11 @@ SYSTEM_PKGS=(
     unrar-free mc btrfs-progs exfatprogs ntfs-3g os-prober llvm clang clang-tools clang-tidy
     adb fastboot fsarchiver inxi pv rsync 7zip makeself zenity innoextract needrestart flatpak timeshift
     python3-defusedxml python3-packaging python3-pip python3-tqdm
-    libayatana-appindicator3-1 gamemode mangohud vkd3d-compiler winetricks
+    libayatana-appindicator3-1 gamemode mangohud vkd3d-compiler wine winetricks
     gcc g++ make cmake meson ninja-build pkg-config
     ghostwriter gnome-disk-utility zram-tools
     zsh zsh-syntax-highlighting zsh-autosuggestions fastfetch
-    cdemu-client cdemu-daemon vhba-dkms
-    wine wine64
-    handbrake handbrake-cli
+    cdemu-client cdemu-daemon vhba-dkms handbrake handbrake-cli 
     virt-manager qemu-system qemu-utils libvirt-daemon-system libvirt-clients
     qt6-qpa-plugins libqt6quick6 qml6-module-qtquick-controls
     qml6-module-qtquick-layouts qml6-module-qtquick-window
@@ -589,7 +587,7 @@ SYSTEM_PKGS=(
 )
 
 PKGS_32BIT=(
-    libpulse0:i386 libopenal1:i386 wine32:i386
+    libpulse0:i386 libopenal1:i386 
     libgamemode0:i386 libgamemodeauto0:i386
     libpipewire-0.3-0t64:i386 pipewire-alsa:i386 libasound2-plugins:i386
     libxrandr2:i386 libxrender1:i386
