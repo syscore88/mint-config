@@ -578,7 +578,7 @@ SYSTEM_PKGS=(
     gcc g++ make cmake meson ninja-build pkg-config
     ghostwriter gnome-disk-utility zram-tools
     zsh zsh-syntax-highlighting zsh-autosuggestions fastfetch
-    cdemu-client cdemu-daemon vhba-dkms handbrake handbrake-cli 
+    cdemu-client cdemu-daemon handbrake handbrake-cli 
     virt-manager qemu-system qemu-utils libvirt-daemon-system libvirt-clients
     qt6-qpa-plugins libqt6quick6 qml6-module-qtquick-controls
     qml6-module-qtquick-layouts qml6-module-qtquick-window
