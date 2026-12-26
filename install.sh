@@ -1013,9 +1013,8 @@ fi
 show_progress 11 $TOTAL_STEPS "$MSG_PHASE_3"
 
 sudo systemctl enable --now fstrim.timer || true
-if command -v update-command-not-found &>/dev/null; then
-    sudo apt-file update || true
-    sudo update-command-not-found || true
+if command -v apt-file &>/dev/null; then
+    sudo apt-get -o DPkg::Lock::Timeout=300 update || true
     echo 'APT::Periodic::Update-Package-Lists "1";' | sudo tee /etc/apt/apt.conf.d/99-update-package-lists >/dev/null || true
     sudo systemctl enable --now apt-daily.timer || true
 fi
